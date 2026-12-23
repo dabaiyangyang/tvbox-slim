@@ -1,0 +1,12 @@
+#!name = 淘宝比价
+#!desc = 打开淘宝商品详情时查慢慢买历史价，通知显示历史最低与当前价位。不外发 Cookie。
+#!author = 糖豆
+#!tag = 比价
+#!system = iOS,iPadOS
+#!version = 1.0.0
+
+[Script]
+http-request ^https?:\/\/(api|h5api)\.m\.taobao\.com\/.*(detail|item) script-path=https://raw.githubusercontent.com/dabaiyangyang/tvbox-slim/main/taobao-price.js, requires-body=1, timeout=15, tag=淘宝比价
+
+[MITM]
+hostname = api.m.taobao.com, h5api.m.taobao.com
