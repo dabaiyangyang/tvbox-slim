@@ -456,6 +456,17 @@
    ]
   },
   {
+   "name": "cl",
+   "hosts": [
+    "magnet"
+   ],
+   "regex": [
+    "最 新",
+    "直 播",
+    "更 新"
+   ]
+  },
+  {
    "name": "proxy",
    "hosts": [
     "hlsztemgsplive.miguvideo.com=hlsztemgsplive.188766.xyz",
@@ -516,17 +527,6 @@
    ],
    "script": [
     "document.getElementsByClassName('vjs-big-play-button')[0].click()"
-   ]
-  },
-  {
-   "name": "cl",
-   "hosts": [
-    "magnet"
-   ],
-   "regex": [
-    "最 新",
-    "直 播",
-    "更 新"
    ]
   },
   {
@@ -685,16 +685,6 @@
      "user-agent": "Mozilla/5.0 (Linux; Android 13; V2049A Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/116.0.0.0 Mobile Safari/537.36"
     }
    }
-  },
-  {
-   "name": "Json并发",
-   "type": 2,
-   "url": "Parallel"
-  },
-  {
-   "name": "Json轮询",
-   "type": 2,
-   "url": "Sequence"
   },
   {
    "name": "聚合",
@@ -891,6 +881,26 @@
    "url": "https://www.ckplayer.vip/jiexi/?url="
   },
   {
+   "name": "Json并发",
+   "type": 2,
+   "url": "Parallel"
+  },
+  {
+   "name": "Json轮询",
+   "type": 2,
+   "url": "Sequence"
+  },
+  {
+   "name": "嗷呜",
+   "type": 0,
+   "url": "https://free.maccms.xyz?url="
+  },
+  {
+   "name": "真帅",
+   "type": 0,
+   "url": "https://jx.77flv.cc/?url="
+  },
+  {
    "name": "王",
    "type": 1,
    "url": "http://122.228.84.103:7777/api/?key=4Dk5tdayvY6NZufEMG&url="
@@ -909,16 +919,6 @@
    "name": "帅",
    "type": 1,
    "url": "http://pan.qiaoji8.com/tvbox/neibu.php?url="
-  },
-  {
-   "name": "嗷呜",
-   "type": 0,
-   "url": "https://free.maccms.xyz?url="
-  },
-  {
-   "name": "真帅",
-   "type": 0,
-   "url": "https://jx.77flv.cc/?url="
   }
  ],
  "sites": [
@@ -944,20 +944,13 @@
    "ext": "https://www.czzy88.com"
   },
   {
-   "key": "ddys",
-   "name": "🎞 低端影视",
+   "key": "csp_Ddys",
+   "name": "🐞低端影视",
    "type": 3,
-   "api": "https://zoe.im/tvbox/sites/ddys/spider.js?v=6e848abf&t=1798113563613",
+   "api": "csp_Ddys",
    "searchable": 1,
    "quickSearch": 1,
-   "filterable": 0,
-   "categories": [
-    "电影",
-    "剧集",
-    "动漫",
-    "综艺",
-    "纪录片"
-   ]
+   "filterable": 1
   },
   {
    "key": "csp_Bdys",
@@ -1076,13 +1069,14 @@
    }
   },
   {
-   "key": "AiNewMuOu",
-   "name": "💓木偶┃4K💓",
+   "name": "🌟┃木偶┃4 K",
+   "key": "moWobg",
    "type": 3,
-   "api": "csp_AiNewMuOuGuard",
+   "api": "csp_WobgAmns",
    "searchable": 1,
    "quickSearch": 1,
-   "changeable": 0
+   "changeable": 1,
+   "ext": "moWobg"
   },
   {
    "key": "drpy_js_豆瓣",
