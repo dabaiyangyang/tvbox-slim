@@ -326,78 +326,6 @@
    ]
   },
   {
-   "name": "农民",
-   "hosts": [
-    "toutiaovod.com"
-   ],
-   "regex": [
-    "video/tos/cn"
-   ]
-  },
-  {
-   "name": "火山",
-   "hosts": [
-    "huoshan.com"
-   ],
-   "regex": [
-    "item_id="
-   ]
-  },
-  {
-   "name": "抖音",
-   "hosts": [
-    "douyin.com"
-   ],
-   "regex": [
-    "is_play_url="
-   ]
-  },
-  {
-   "name": "磁力",
-   "hosts": [
-    "magnet"
-   ],
-   "regex": [
-    "更多",
-    "请访问",
-    "example",
-    "社 區",
-    "x u u",
-    "直 播",
-    "更 新",
-    "社 区",
-    "有趣",
-    "有 趣",
-    "英皇体育",
-    "全中文AV在线",
-    "澳门皇冠赌场",
-    "哥哥快来",
-    "美女荷官",
-    "裸聊",
-    "新片首发",
-    "UUE29"
-   ]
-  },
-  {
-   "name": "饭团",
-   "hosts": [
-    "dadagui",
-    "freeok"
-   ],
-   "script": [
-    "document.querySelector(\"#playleftiframe\").contentWindow.document.querySelector(\"#start\").click();"
-   ]
-  },
-  {
-   "name": "毛驴",
-   "hosts": [
-    "www.maolvys.com"
-   ],
-   "script": [
-    "document.getElementsByClassName('swal-buttonswal-button--confirm')[0].click()"
-   ]
-  },
-  {
    "name": "非凡量子广告",
    "hosts": [
     "vip.ffzy",
@@ -422,6 +350,32 @@
     "15.2666",
     "#EXTINF.*?\\s+.*?p1ayer.*?\\.ts\\s+",
     "#EXTINF.*?\\s+.*?\\/video\\/original.*?\\.ts\\s+"
+   ]
+  },
+  {
+   "name": "磁力广告",
+   "hosts": [
+    "magnet"
+   ],
+   "regex": [
+    "更多",
+    "请访问",
+    "example",
+    "社 區",
+    "x u u",
+    "最 新",
+    "直 播",
+    "更 新",
+    "社 区",
+    "有 趣",
+    "英皇体育",
+    "全中文AV在线",
+    "澳门皇冠赌场",
+    "哥哥快来",
+    "美女荷官",
+    "裸聊",
+    "新片首发",
+    "UUE29"
    ]
   },
   {
@@ -453,6 +407,52 @@
    "regex": [
     "#EXT-X-DISCONTINUITY\\r*\\n*#EXTINF:6.666667,[\\s\\S]*?#EXT-X-DISCONTINUITY",
     "#EXTINF.*?\\s+.*?1o.*?\\.ts\\s+"
+   ]
+  },
+  {
+   "name": "火山嗅探",
+   "hosts": [
+    "huoshan.com"
+   ],
+   "regex": [
+    "item_id="
+   ]
+  },
+  {
+   "name": "抖音嗅探",
+   "hosts": [
+    "douyin.com"
+   ],
+   "regex": [
+    "is_play_url="
+   ]
+  },
+  {
+   "name": "农民",
+   "hosts": [
+    "toutiaovod.com"
+   ],
+   "regex": [
+    "video/tos/cn"
+   ]
+  },
+  {
+   "name": "饭团",
+   "hosts": [
+    "dadagui",
+    "freeok"
+   ],
+   "script": [
+    "document.querySelector(\"#playleftiframe\").contentWindow.document.querySelector(\"#start\").click();"
+   ]
+  },
+  {
+   "name": "毛驴",
+   "hosts": [
+    "www.maolvys.com"
+   ],
+   "script": [
+    "document.getElementsByClassName('swal-buttonswal-button--confirm')[0].click()"
    ]
   },
   {
@@ -687,39 +687,14 @@
    }
   },
   {
-   "name": "聚合",
-   "type": 3,
-   "url": "Demo"
+   "name": "Json并发",
+   "type": 2,
+   "url": "Parallel"
   },
   {
-   "name": "影视",
-   "type": 3,
-   "url": "影视"
-  },
-  {
-   "name": "牛牛",
-   "type": 1,
-   "url": "",
-   "ext": {
-    "flag": [
-     "QD4K",
-     "iyf",
-     "duanju",
-     "gzcj",
-     "GTV",
-     "GZYS",
-     "weggz",
-     "Ace"
-    ],
-    "header": {
-     "User-Agent": "okhttp/4.9.1"
-    }
-   }
-  },
-  {
-   "name": "夜幕",
-   "type": 0,
-   "url": ""
+   "name": "Json轮询",
+   "type": 2,
+   "url": "Sequence"
   },
   {
    "name": "-咸鱼-",
@@ -805,6 +780,11 @@
    }
   },
   {
+   "name": "聚合",
+   "type": 3,
+   "url": "Demo"
+  },
+  {
    "name": "线路1",
    "type": 0,
    "url": "https://jx.xmflv.com/?url=",
@@ -881,14 +861,34 @@
    "url": "https://www.ckplayer.vip/jiexi/?url="
   },
   {
-   "name": "Json并发",
-   "type": 2,
-   "url": "Parallel"
+   "name": "影视",
+   "type": 3,
+   "url": "影视"
   },
   {
-   "name": "Json轮询",
-   "type": 2,
-   "url": "Sequence"
+   "name": "牛牛",
+   "type": 1,
+   "url": "",
+   "ext": {
+    "flag": [
+     "QD4K",
+     "iyf",
+     "duanju",
+     "gzcj",
+     "GTV",
+     "GZYS",
+     "weggz",
+     "Ace"
+    ],
+    "header": {
+     "User-Agent": "okhttp/4.9.1"
+    }
+   }
+  },
+  {
+   "name": "夜幕",
+   "type": 0,
+   "url": ""
   },
   {
    "name": "嗷呜",
@@ -944,13 +944,20 @@
    "ext": "https://www.czzy88.com"
   },
   {
-   "key": "csp_Ddys",
-   "name": "🐞低端影视",
+   "key": "ddys",
+   "name": "🎞 低端影视",
    "type": 3,
-   "api": "csp_Ddys",
+   "api": "https://zoe.im/tvbox/sites/ddys/spider.js?v=6e848abf&t=1798284030795",
    "searchable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 0,
+   "categories": [
+    "电影",
+    "剧集",
+    "动漫",
+    "综艺",
+    "纪录片"
+   ]
   },
   {
    "key": "csp_Bdys",
